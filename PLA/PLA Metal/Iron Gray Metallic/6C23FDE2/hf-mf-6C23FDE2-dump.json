@@ -1,0 +1,269 @@
+{
+  "Created": "proxmark3",
+  "FileType": "mfc v2",
+  "Card": {
+    "UID": "6C23FDE2",
+    "ATQA": "0400",
+    "SAK": "08"
+  },
+  "blocks": {
+    "0": "6C23FDE25008040005AA074B88A99990",
+    "1": "4130322D443200004746413032000000",
+    "2": "504C4100000000000000000000000000",
+    "3": "93C8A838EED58787876932CE55FC4143",
+    "4": "504C41204D6574616C00000000000000",
+    "5": "43403DFFE80300000000E03F00000000",
+    "6": "3700080000000000E600BE0000000000",
+    "7": "00000000000087878769C564AAFD45F4",
+    "8": "A4383421E803E8036666663FCDCC4C3E",
+    "9": "242A51962143447E978F17AA96ECBF33",
+    "10": "00000000E11900000000000000000000",
+    "11": "1FD7F187F31287878769265F997E3E95",
+    "12": "323032365F30355F30395F30395F3236",
+    "13": "32365F30355F30395F30390000000000",
+    "14": "000000004A0100000000000000000000",
+    "15": "BEBDB022B5C1878787696A404820AF3A",
+    "16": "02000100000000000000000000000000",
+    "17": "00000000000000000000000000000000",
+    "18": "00000000000000000000000000000000",
+    "19": "D4263AAD4651878787690B7C27E195D2",
+    "20": "00000000000000000000000000000000",
+    "21": "00000000000000000000000000000000",
+    "22": "00000000000000000000000000000000",
+    "23": "41D664DD71898787876996D5ED0CEB98",
+    "24": "00000000000000000000000000000000",
+    "25": "00000000000000000000000000000000",
+    "26": "00000000000000000000000000000000",
+    "27": "31BB60E49B65878787692C2C57758E15",
+    "28": "00000000000000000000000000000000",
+    "29": "00000000000000000000000000000000",
+    "30": "00000000000000000000000000000000",
+    "31": "FC3A3CCE19A98787876974A84650521F",
+    "32": "00000000000000000000000000000000",
+    "33": "00000000000000000000000000000000",
+    "34": "00000000000000000000000000000000",
+    "35": "FEABBDB5889E878787692D2D5DC10B74",
+    "36": "00000000000000000000000000000000",
+    "37": "00000000000000000000000000000000",
+    "38": "00000000000000000000000000000000",
+    "39": "E9A762726031878787692BB587E3C5BE",
+    "40": "01000000000000000000000000000000",
+    "41": "00000000000000000000000000000000",
+    "42": "55CEC5D07AFABF2D76FA86ECA37FB2F4",
+    "43": "127AEF2338AE878787694CA1EB127E3E",
+    "44": "CAB00C934C16F45B5E25EF73B8C31CBA",
+    "45": "2BF844EBAD545C772F2DC7575C32D760",
+    "46": "6EB76BC0324A73BF1FF9CC42759CE5AA",
+    "47": "FF4B119D460787878769A24A9998B13A",
+    "48": "305A483CB28933422CD4E58D8EB2F259",
+    "49": "99F8AF6CE624643A0C4FA9135BDEA39C",
+    "50": "875977B78E4F9E76F1BBFA54DA18AC49",
+    "51": "FC05889B6145878787696AC229DFA398",
+    "52": "8972AF25CB768401100C7B6BA5756562",
+    "53": "DDCD4FD2F393389F551728EDDEF045D6",
+    "54": "90BF062C606B5A46626503CC6D88ED11",
+    "55": "A54F5596469C878787694C093890D491",
+    "56": "6F89C9C63CBAD32146AFA0721204AAE6",
+    "57": "2427BE3B8AC880AFA42C618C01055F05",
+    "58": "44A4DB9FC7A23815BDB7E6A0D611C295",
+    "59": "D0F0F0AF63EC878787695E73219EC446",
+    "60": "1DBAA42E4EDDB49EC7AE2394D17322C8",
+    "61": "9B2C6A1636B3FD0A73CB9C066F5AB2E0",
+    "62": "9BECA83877292BE852171DA5F86BEEFC",
+    "63": "93FF2A4679888787876944BDDE483FDE"
+  },
+  "SectorKeys": {
+    "0": {
+      "KeyA": "93C8A838EED5",
+      "KeyB": "32CE55FC4143",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block0": "read AB",
+        "block1": "read AB",
+        "block2": "read AB",
+        "block3": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    },
+    "1": {
+      "KeyA": "000000000000",
+      "KeyB": "C564AAFD45F4",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block4": "read AB",
+        "block5": "read AB",
+        "block6": "read AB",
+        "block7": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    },
+    "2": {
+      "KeyA": "1FD7F187F312",
+      "KeyB": "265F997E3E95",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block8": "read AB",
+        "block9": "read AB",
+        "block10": "read AB",
+        "block11": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    },
+    "3": {
+      "KeyA": "BEBDB022B5C1",
+      "KeyB": "6A404820AF3A",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block12": "read AB",
+        "block13": "read AB",
+        "block14": "read AB",
+        "block15": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    },
+    "4": {
+      "KeyA": "D4263AAD4651",
+      "KeyB": "0B7C27E195D2",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block16": "read AB",
+        "block17": "read AB",
+        "block18": "read AB",
+        "block19": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    },
+    "5": {
+      "KeyA": "41D664DD7189",
+      "KeyB": "96D5ED0CEB98",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block20": "read AB",
+        "block21": "read AB",
+        "block22": "read AB",
+        "block23": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    },
+    "6": {
+      "KeyA": "31BB60E49B65",
+      "KeyB": "2C2C57758E15",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block24": "read AB",
+        "block25": "read AB",
+        "block26": "read AB",
+        "block27": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    },
+    "7": {
+      "KeyA": "FC3A3CCE19A9",
+      "KeyB": "74A84650521F",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block28": "read AB",
+        "block29": "read AB",
+        "block30": "read AB",
+        "block31": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    },
+    "8": {
+      "KeyA": "FEABBDB5889E",
+      "KeyB": "2D2D5DC10B74",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block32": "read AB",
+        "block33": "read AB",
+        "block34": "read AB",
+        "block35": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    },
+    "9": {
+      "KeyA": "E9A762726031",
+      "KeyB": "2BB587E3C5BE",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block36": "read AB",
+        "block37": "read AB",
+        "block38": "read AB",
+        "block39": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    },
+    "10": {
+      "KeyA": "127AEF2338AE",
+      "KeyB": "4CA1EB127E3E",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block40": "read AB",
+        "block41": "read AB",
+        "block42": "read AB",
+        "block43": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    },
+    "11": {
+      "KeyA": "FF4B119D4607",
+      "KeyB": "A24A9998B13A",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block44": "read AB",
+        "block45": "read AB",
+        "block46": "read AB",
+        "block47": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    },
+    "12": {
+      "KeyA": "FC05889B6145",
+      "KeyB": "6AC229DFA398",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block48": "read AB",
+        "block49": "read AB",
+        "block50": "read AB",
+        "block51": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    },
+    "13": {
+      "KeyA": "A54F5596469C",
+      "KeyB": "4C093890D491",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block52": "read AB",
+        "block53": "read AB",
+        "block54": "read AB",
+        "block55": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    },
+    "14": {
+      "KeyA": "D0F0F0AF63EC",
+      "KeyB": "5E73219EC446",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block56": "read AB",
+        "block57": "read AB",
+        "block58": "read AB",
+        "block59": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    },
+    "15": {
+      "KeyA": "93FF2A467988",
+      "KeyB": "44BDDE483FDE",
+      "AccessConditions": "87878769",
+      "AccessConditionsText": {
+        "block60": "read AB",
+        "block61": "read AB",
+        "block62": "read AB",
+        "block63": "read ACCESS by AB; write ACCESS by B",
+        "UserData": "69"
+      }
+    }
+  }
+}
