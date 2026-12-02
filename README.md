@@ -293,6 +293,16 @@ Status Icon Legend:
 | [Baby Blue](./PLA/PLA%20Pure/Baby%20Blue)           | 17600         | A19-B00    | ✅     |
 | [Apricot](./PLA/PLA%20Pure/Apricot)                 | 17300         | A19-A00    | ✅     |
 
+#### [PLA Palette](./PLA/PLA%20Palette)
+
+| Color                                  | Filament Code | Variant ID | Status |
+| -------------------------------------- | ------------- | ---------- | ------ |
+| [Cyan](./PLA/PLA%20Palette/Cyan)       | 18600         | A20-B00    | ✅     |
+| [Magenta](./PLA/PLA%20Palette/Magenta) | 18200         | A20-R00    | ✅     |
+| [Yellow](./PLA/PLA%20Palette/Yellow)   | 18400         | A20-Y00    | ✅     |
+| [Key](./PLA/PLA%20Palette/Key)         | 18101         | ?          | ❌     |
+| [White](./PLA/PLA%20Palette/White)     | 18100         | A20-W00    | ✅     |
+
 ### [PETG](./PETG)
 
 #### [PETG Basic](./PETG/PETG%20Basic)
@@ -467,13 +477,28 @@ Status Icon Legend:
 | [White](./TPU/TPU%20for%20AMS/White)             | 53100         | U02-W0     | ✅     |
 | [Yellow](./TPU/TPU%20for%20AMS/Yellow)           | 53400         | U02-Y0     | ✅     |
 
+#### [TPU 75A (2.85mm)](./TPU/TPU%2075A)
+
+| Color                                                | Filament Code | Variant ID | Status |
+| ---------------------------------------------------- | ------------- | ---------- | ------ |
+| [Black](./TPU/TPU%2075A/Black)                       | 56100         | U06-K00    | ✅     |
+| [Grass Green](./TPU/TPU%2075A/Grass%20Green)         | 56501         | ?          | ❌     |
+| [Dark Green](./TPU/TPU%2075A/Dark%20Green)           | 56500         | ?          | ❌     |
+| [Red](./TPU/TPU%2075A/Red)                           | 56200         | ?          | ❌     |
+| [Pink](./TPU/TPU%2075A/Pink)                         | 56701         | ?          | ❌     |
+| [Purple](./TPU/TPU%2075A/Purple)                     | 56700         | ?          | ❌     |
+| [Dark Ivory](./TPU/TPU%2075A/Dark%20Ivory)           | 56401         | ?          | ❌     |
+| [Lemon Yellow](./TPU/TPU%2075A/Lemon%20Yellow)       | 56400         | ?          | ❌     |
+| [Cyan](./TPU/TPU%2075A/Cyan)                         | 56600         | ?          | ❌     |
+| [Mandarin Orange](./TPU/TPU%2075A/Mandarin%20Orange) | 56300         | ?          | ❌     |
+
 ### [PA](./PA)
 
 #### [PAHT-CF](./PA/PAHT-CF)
 
-| Color                       | Filament Code | Variant ID | Status |
-| --------------------------- | ------------- | ---------- | ------ |
-| [Black](./PA/PAHT-CF/Black) | 70100         | N04-K0     | ✅     |
+| Color                       | Filament Code | Variant ID    | Status |
+| --------------------------- | ------------- | ------------- | ------ |
+| [Black](./PA/PAHT-CF/Black) | 70100         | N04-K0/N03-K0 | ✅     |
 
 #### [PA6-GF](./PA/PA6-GF)
 
@@ -481,7 +506,7 @@ Status Icon Legend:
 | ---------------------------- | ------------- | ---------- | ------ |
 | [Blue](./PA/PA6-GF/Blue)     | 72600         | N08-B0     | ❌     |
 | [White](./PA/PA6-GF/White)   | 72102         | N08-D0     | ✅     |
-| [Gray](./PA/PA6-GF/Gray)     | 72103         | N08-D1     | ❌     |
+| [Gray](./PA/PA6-GF/Gray)     | 72103         | N08-D1     | ✅     |
 | [Lime](./PA/PA6-GF/Lime)     | 72500         | N08-G0     | ✅     |
 | [Black](./PA/PA6-GF/Black)   | 72104         | N08-K0     | ✅     |
 | [Brown](./PA/PA6-GF/Brown)   | 72800         | N08-N0     | ❌     |
